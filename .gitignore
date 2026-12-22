@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Pack signing private key and build output - never commit
+tools/pack_builder/keys/
+tools/pack_builder/dist/
+__pycache__/
+
+# App signing keystores and on-device model files (large, licensed) - never commit
+*.jks
+*.keystore
+*.task
+*.bin
+/app/release/

@@ -1,0 +1,20 @@
+{
+  "id": "croptrack-crop-survey-v1",
+  "title_en": "Crop Survey",
+  "title_gu": "પાક સર્વે",
+  "note": "Synthetic stand-in for the CropTrack crop survey form schema (no product code or client data used).",
+  "fields": [
+    {"id": "farmer_name", "label_en": "Farmer name", "label_gu": "ખેડૂતનું નામ", "type": "text", "required": true},
+    {"id": "village", "label_en": "Village", "label_gu": "ગામ", "type": "text", "required": true},
+    {"id": "crop", "label_en": "Crop", "label_gu": "પાક", "type": "choice", "required": true,
+     "options": ["groundnut", "cotton", "wheat", "castor", "cumin", "bajra", "paddy", "sesame"]},
+    {"id": "season", "label_en": "Season", "label_gu": "ઋતુ", "type": "choice", "required": true,
+     "options": ["kharif", "rabi", "summer"]},
+    {"id": "area_acres", "label_en": "Area (acres)", "label_gu": "વિસ્તાર (એકર)", "type": "number", "required": true},
+    {"id": "sowing_date", "label_en": "Sowing date (YYYY-MM-DD)", "label_gu": "વાવણી તારીખ", "type": "date", "required": false},
+    {"id": "soil_type", "label_en": "Soil type", "label_gu": "જમીનનો પ્રકાર", "type": "choice", "required": false,
+     "options": ["black", "sandy", "loamy", "clay"]},
+    {"id": "irrigation", "label_en": "Irrigation", "label_gu": "પિયત", "type": "choice", "required": false,
+     "options": ["drip", "sprinkler", "canal", "borewell", "rainfed"]}
+  ]
+}
